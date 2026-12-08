@@ -1,5 +1,5 @@
 # 💫 About Me:
-Curiosity didn't kill this Kat, it built products. Turning midnight ideas <br>and random experiments into real, working software.<br><br>Hi my Name Is Katlego Morwamohube. Technology enthusiast with a<br>passion for building secure, high-performance applications. I specialize<br>in software development, cybersecurity, and IT solutions that drive innovation <br>and protect digital assets.
+Curiosity didn't kill this Kat, it built products. Turning midnight ideas <br>and random experiments into real, working software.<br><br>Hi my Name Is Katlego Morwamohube. Technology enthusiast with a<br>passion for building secure, high-performance applications. I specialize<br>in software development, networking, cybersecurity, and IT solutions that drive innovation <br>and protect digital assets.
 
 
 ## 🌐 Socials:
